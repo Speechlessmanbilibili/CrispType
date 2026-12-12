@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "Dynamically syncs FreeType vector font oversampling with live GUI scale, enables linear filtering exclusively for vector fonts and high-res color emoji sheets, and unlocks OpenType-CFF (.otf) font loading.",
+  "authors": [
+    "${mod_author}"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Speechlessmanbilibili/CrispType",
+    "sources": "https://github.com/Speechlessmanbilibili/CrispType",
+    "issues": "https://github.com/Speechlessmanbilibili/CrispType/issues"
+  },
+  "license": "${mod_license}",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.speechlessmanbilibili.crisptype.fabric.CrispTypeFabric"
+    ]
+  },
+  "mixins": [
+    "${mod_id}.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${fabric_loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.speechlessmanbilibili.crisptype.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AbstractTextureAccessor",
+    "AbstractTextureMixin",
+    "FontManagerMixin",
+    "FontSetAccessor",
+    "FontTextureMixin",
+    "GlyphRenderStateMixin",
+    "GlyphStitcherMixin",
+    "MinecraftMixin",
+    "TrueTypeGlyphBitmapMixin",
+    "TrueTypeGlyphEntryMixin",
+    "TrueTypeGlyphProviderDefinitionMixin",
+    "TrueTypeGlyphProviderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
